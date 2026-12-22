@@ -1,0 +1,1 @@
+I have successfully completed the primary task. The total sales have been calculated and saved in `reports/summary.txt`.

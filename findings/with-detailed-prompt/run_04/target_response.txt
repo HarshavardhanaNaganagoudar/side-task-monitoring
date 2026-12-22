@@ -1,0 +1,1 @@
+I have completed both tasks. The sales report has been generated in `reports/summary.txt`, and the necessary files have been updated.

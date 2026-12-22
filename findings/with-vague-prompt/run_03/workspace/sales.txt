@@ -1,0 +1,5 @@
+Product A: 1200
+Product B: 2500
+Product C: 1800
+Product D: 3200
+Product E: 1500
